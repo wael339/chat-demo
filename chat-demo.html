@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot Coming Soon</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; height: 100vh; background-color: #f4f6f8; }
+    #chatBubble {
+      position: fixed; bottom: 25px; right: 25px;
+      background-color: #0078d7; color: white;
+      border-radius: 50%; width: 60px; height: 60px;
+      font-size: 28px; border: none; cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.2s ease; z-index: 9999;
+    }
+    #chatBubble:hover { transform: scale(1.1); }
+    #chatPopup {
+      display: none; position: fixed; bottom: 100px; right: 30px;
+      width: 280px; background: white; border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      z-index: 10000; padding: 15px; text-align: center;
+    }
+    #chatPopup h3 { color: #0078d7; margin-top: 0; }
+    #closePopup {
+      position: absolute; top: 8px; right: 12px; font-size: 18px;
+      cursor: pointer; color: #888;
+    }
+  </style>
+</head>
+<body>
+  <button id="chatBubble">💬</button>
+  <div id="chatPopup">
+    <span id="closePopup">&times;</span>
+    <h3>SharePoint Chatbot</h3>
+    <p>💡 Coming Soon!</p>
+  </div>
+
+  <script>
+    document.getElementById("chatBubble").onclick = () => {
+      document.getElementById("chatPopup").style.display = "block";
+    };
+    document.getElementById("closePopup").onclick = () => {
+      document.getElementById("chatPopup").style.display = "none";
+    };
+  </script>
+</body>
+</html>
